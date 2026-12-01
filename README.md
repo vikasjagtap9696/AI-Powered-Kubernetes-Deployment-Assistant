@@ -208,8 +208,8 @@ docker login
  
 ```bash
 cd /root
-git clone https://github.com/<your-username>/ai-k8s-assistant.git
-cd ai-k8s-assistant
+git clone https://github.com/<your-username>/AI-Powered-Kubernetes-Deployment-Assistant.git
+cd AI-Powered-Kubernetes-Deployment-Assistant
  
 python3.12 -m venv .venv
 source .venv/bin/activate
@@ -296,34 +296,13 @@ kubectl get service -n ai-deployments
  
 ---
  
-## 🔐 Security Notes
- 
-- Keep `.env` in `.gitignore`; never commit tokens or passwords.
-- Use a GitHub token with minimum required scope and rotate it regularly.
-- Restrict the EC2 security group for port 8501 to trusted IPs.
-- Use a Docker Hub access token instead of your account password.
----
- 
-## 🛣️ Roadmap
- 
-- [ ] Ingress + custom domain (Route 53)
-- [ ] Multi-environment namespaces (dev / staging / prod)
-- [ ] Rollback and rollout status in GUI
-- [ ] Live pod logs viewer
-- [ ] Auto-detect application port from AI analysis
-- [ ] Image tagging by commit SHA
----
- 
-## 📄 Resume Summary
- 
-Designed and developed an AI-powered deployment platform that automates application deployment from GitHub repositories to an AWS-hosted Kops Kubernetes cluster using Streamlit, Ollama Llama 3.1, MCP 2.0, Docker and Kubernetes. Automated repository analysis, Dockerfile generation, image build/push, and Kubernetes Namespace, Deployment, Service and AWS LoadBalancer provisioning through a unified GUI.
- 
----
+
+
  
 ## 👤 Author
  
 **Reyaz Shaik**
-GitHub: [@ReyazShaik](https://github.com/ReyazShaik)
+GitHub: [@Vikasjagtap9696](https://github.com/vikasjagtap9696)
  
 ---
  
