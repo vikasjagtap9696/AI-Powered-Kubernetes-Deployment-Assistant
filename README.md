@@ -301,7 +301,7 @@ kubectl get service -n ai-deployments
  
 ## 👤 Author
  
-**Reyaz Shaik**
+**Vikas jagtap**
 GitHub: [@Vikasjagtap9696](https://github.com/vikasjagtap9696)
  
 ---
